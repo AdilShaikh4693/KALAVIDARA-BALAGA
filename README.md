@@ -1,3 +1,4 @@
+
 # Kalavadira Balaga
 
 ## 📌 Project Overview
@@ -28,3 +29,7 @@ The app is designed to support and connect members of a cultural/community organ
 
 ## 👨‍💻 Developer
 ADIL SHAIKH
+
+# KALAVIDARA-BALAGA
+Kalavidara Balaga is an Android application developed using Jetpack Compose to support artists and cultural activities. The app helps users explore events, artist profiles, and program details through a simple and user-friendly interface. It focuses on modern UI design, smooth navigation, and better user experience using basic AI concepts.
+d1fb36581a867397487a805e4e7d61a9b1fd65ac
